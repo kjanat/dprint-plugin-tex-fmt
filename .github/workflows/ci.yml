@@ -71,6 +71,6 @@ jobs:
         with:
           name: plugin-wasm
           path: target/wasm32-unknown-unknown/wasm-release/
-      - uses: kjanat/dprint-check@v3
+      - uses: kjanat/dprint-check@v4
         with: { install-only: true }
       - run: bash scripts/e2e.sh
